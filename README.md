@@ -1,10 +1,10 @@
-# 🧠 ATLAS
+# 🧠 MAY
 
-**A.T.L.A.S — Automated Tactical Logic & Action System**
+**M.A.Y. — Modular Assistant for Yield**
 
-ATLAS é um assistente técnico *Jarvis-like*, focado em **orquestração, automação e observabilidade**, criado para desenvolvedores, engenheiros de software e profissionais de infraestrutura.
+MAY é um assistente técnico *Jarvis-like*, focado em **orquestração, automação e observabilidade**, criado para desenvolvedores, engenheiros de software e profissionais de infraestrutura.
 
-> ⚠️ ATLAS **não é uma IA baseada em Machine Learning**.
+> ⚠️ MAY **não é uma IA baseada em Machine Learning**.
 >
 > Ele é um **sistema determinístico, orientado a eventos e contexto**, projetado para executar ações reais no sistema de forma inteligente, previsível e extensível.
 
@@ -21,13 +21,13 @@ Criar um **assistente pessoal técnico** capaz de:
 * Monitorar sistemas e reagir a eventos
 * Ser extensível via **plugins**
 
-ATLAS foi pensado como um projeto pessoal **de engenharia**, não como um experimento de IA.
+MAY foi pensado como um projeto pessoal **de engenharia**, não como um experimento de IA.
 
 ---
 
 ## 🧩 Conceito Central
 
-ATLAS funciona como um **cérebro de automação**:
+MAY funciona como um **cérebro de automação**:
 
 * Você dá comandos
 * O sistema entende a **intenção**
@@ -47,7 +47,7 @@ Tudo isso **sem NLP avançado ou redes neurais**.
 └─────────┬────────┘
           │
 ┌─────────▼────────┐
-│  Command Engine  │  ← Núcleo do ATLAS
+│  Command Engine  │  ← Núcleo do MAY
 └─────────┬────────┘
           │
 ┌─────────▼────────┐
@@ -77,8 +77,8 @@ O **Command Engine** é responsável por:
 ### Exemplo de comando
 
 ```txt
-atlas> monitor api-gateway
-atlas> notify me if latency exceeds 200ms
+MAY> monitor api-gateway
+MAY> notify me if latency exceeds 200ms
 ```
 
 Internamente:
@@ -106,15 +106,15 @@ Responsável por manter:
 Permite comandos encadeados como:
 
 ```txt
-atlas> start monitoring auth-service
-atlas> and notify me if errors increase
+MAY> start monitoring auth-service
+MAY> and notify me if errors increase
 ```
 
 ---
 
 ## 🔌 Sistema de Plugins
 
-ATLAS é **plugin-first**.
+MAY é **plugin-first**.
 
 Cada plugin adiciona um novo conjunto de capacidades ao sistema.
 
@@ -135,9 +135,9 @@ Plugins são carregados dinamicamente em runtime.
 ### Fase 1 — CLI
 
 ```txt
-atlas> status
-atlas> list active tasks
-atlas> stop monitoring
+MAY> status
+MAY> list active tasks
+MAY> stop monitoring
 ```
 
 ### Fase 2 — Desktop (futuro)
@@ -171,7 +171,7 @@ atlas> stop monitoring
 
 ## 📌 Motivação
 
-ATLAS nasceu da vontade de criar um **assistente técnico real**, útil no dia a dia, que:
+MAY nasceu da vontade de criar um **assistente técnico real**, útil no dia a dia, que:
 
 * Automatize tarefas repetitivas
 * Centralize controle
@@ -188,6 +188,7 @@ Este projeto é open-source e distribuído sob a licença MIT.
 
 ## ✨ Nome
 
-**ATLAS — Automated Tactical Logic & Action System**
+**MAY — Automated Tactical Logic & Action System**
+Em Português, Assistente Modular para Rendimento.
 
 > *Built to carry the weight of complex systems.*
